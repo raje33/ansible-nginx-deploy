@@ -1,0 +1,7 @@
+---
+- name: Deploy application on Nginx server
+  hosts: nginx
+  become: yes
+  roles:
+    - nginx-deploy
+

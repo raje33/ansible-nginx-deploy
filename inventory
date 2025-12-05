@@ -1,0 +1,2 @@
+[nginx]
+nginx-server ansible_host=44.222.196.152 ansible_user=ubuntu

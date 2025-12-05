@@ -1,0 +1,4 @@
+app_name: myapp
+app_root: /var/www/myapp
+nginx_config_path: /etc/nginx/sites-available/myapp
+
